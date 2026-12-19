@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f6b5b"/>
+      <stop offset="100%" stop-color="#173f36"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="100%" stop-color="#f2e2c8"/>
+    </linearGradient>
+  </defs>
+  <!-- 圓角底徽章 -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#e6b865" stroke-width="3"/>
+  <!-- 熱氣 -->
+  <path d="M23 19c0-3 3-3 3-6" fill="none" stroke="#ffe7ad" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M31 18c0-3.5 3-3.5 3-7" fill="none" stroke="#ffe7ad" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M39 19c0-3 3-3 3-6" fill="none" stroke="#ffe7ad" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- 盤子 -->
+  <ellipse cx="30" cy="49" rx="19" ry="4.5" fill="#d9b27a"/>
+  <ellipse cx="30" cy="47.5" rx="17" ry="3.5" fill="#fff6e6"/>
+  <!-- 把手 -->
+  <path d="M43 29h3.5a5.5 5.5 0 0 1 0 11H42" fill="none" stroke="#f6e7cf" stroke-width="4" stroke-linecap="round"/>
+  <!-- 咖啡杯身 -->
+  <path d="M16 25h28v11c0 7.7-6.3 13-14 13s-14-5.3-14-13V25z" fill="url(#cup)" stroke="#7a4420" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- 杯口咖啡 -->
+  <ellipse cx="30" cy="25" rx="14" ry="4.2" fill="#5c3018" stroke="#7a4420" stroke-width="1.8"/>
+  <!-- 拉花愛心 -->
+  <path d="M30 27.6c-2.6-1.6-4.2-3-2.6-4.1 1-.7 2-.1 2.6.8.6-.9 1.6-1.5 2.6-.8 1.6 1.1 0 2.5-2.6 4.1z" fill="#fff3dc"/>
+</svg>
