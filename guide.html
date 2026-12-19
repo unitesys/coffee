@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <link rel="icon" href="./assets/coffee_pro-CLm7Lsjf.png" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>咖啡小當家・完整遊戲說明</title>
+  <script type="module" crossorigin src="./assets/guide-CJEjZC62.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/config-yIUFFACu.js">
+  <link rel="stylesheet" crossorigin href="./assets/config-DwiJ-m3E.css">
+</head>
+<body class="guide-body">
+  <main class="guide-page">
+    <div class="guide-card" aria-labelledby="guide-title">
+      <div class="guide-header">
+        <h2 id="guide-title">📖 咖啡小當家・完整遊戲說明</h2>
+        <button id="btn-help-x" title="關閉" type="button" aria-label="關閉">✕</button>
+      </div>
+
+      <div class="guide-tabs" role="tablist">
+        <button class="guide-tab active" id="tab-flow" aria-controls="pane-flow" data-guide-tab="flow" role="tab" aria-selected="true">📖 玩法與規則</button>
+        <button class="guide-tab" id="tab-controls" aria-controls="pane-controls" data-guide-tab="controls" role="tab" aria-selected="false">🖱️ 操作與觸控</button>
+        <button class="guide-tab" id="tab-starter" aria-controls="pane-starter" data-guide-tab="starter" role="tab" aria-selected="false">🪑 設備與員工</button>
+        <button class="guide-tab" id="tab-tips" aria-controls="pane-tips" data-guide-tab="tips" role="tab" aria-selected="false">✨ 備餐與秘訣</button>
+      </div>
+
+      <div class="guide-scroll" tabindex="0">
+        <!-- 分頁 1：玩法與規則 -->
+        <section class="guide-pane" role="tabpanel" id="pane-flow" aria-labelledby="tab-flow" data-guide-pane="flow">
+          <div class="guide-section-title">🔄 咖啡小當家・每日營運循環</div>
+          <ol class="guide-flow">
+            <li>
+              <span class="step-num">1</span>
+              <div class="step-emoji">☕</div>
+              <h3>開店前備餐</h3>
+              <div>決定今日各款咖啡與甜點的準備份數</div>
+              <strong>立即扣除總成本！</strong>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div class="step-emoji">🧾</div>
+              <h3>櫃檯點餐排位</h3>
+              <div>1–4 人客群一起點餐，安排 1/2/4 人空桌</div>
+              <strong>3 人組須坐 4 人桌</strong>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div class="step-emoji">🔁</div>
+              <h3>缺貨同價替換</h3>
+              <div>售完可換同類同價商品，或 1.3x 緊急追加</div>
+              <strong>無法供應留差評</strong>
+            </li>
+            <li>
+              <span class="step-num">4</span>
+              <div class="step-emoji">⏳</div>
+              <h3>沒位子可候補</h3>
+              <div>暫無合適空桌時將客人加入候補等候區</div>
+              <strong>逾時離開留差評！</strong>
+            </li>
+            <li>
+              <span class="step-num">5</span>
+              <div class="step-emoji">🌙</div>
+              <h3>打烊報廢結算</h3>
+              <div>未售完份數全數報廢歸零，扣除店租薪資</div>
+              <strong>星等影響來客率！</strong>
+            </li>
+          </ol>
+
+          <div class="guide-grid-2">
+            <div class="guide-box">
+              <h4>☕ 每日備餐與緊急追加規則</h4>
+              <ul>
+                <li><strong>開店前備餐</strong>：每天開始（<code>08:00</code>）前會跳出「今日備餐設定」視窗，確認後<strong>立即從現金扣除今日總備餐成本</strong>。</li>
+                <li><strong>未售完報廢</strong>：打烊（<code>20:00</code>）後，所有未售完的咖啡與甜點將<strong>全部報廢歸零</strong>，結算視窗會列出報廢份數與原成本損失。</li>
+                <li><strong>營業中緊急追加</strong>：若熱賣品項中途售完，可從左側庫存面板、<code>☕ 菜單</code> 分頁或櫃檯缺貨提示中進行<strong>緊急追加</strong>（成本為標準的 <strong>1.3 倍</strong>）。</li>
+                <li><strong>時間流速</strong>：1 個遊戲日（<code>08:00 ～ 20:00</code>）＝實際 4 分鐘（1x），可切換 2x 或按 <code>Space</code> 暫停。</li>
+              </ul>
+            </div>
+
+            <div class="guide-box">
+              <h4>🪑 內用點餐、外送、候補與差評</h4>
+              <ul>
+                <li><strong>1–4 位一起點餐</strong>：每組客人有 1～4 位不等，每人預設點 <strong>1 杯咖啡</strong>並有機率加點 <strong>1 份甜點</strong>；整組於櫃檯一次確認。</li>
+                <li><strong>售完替換同價商品</strong>：若某項商品售完，可一鍵替換為<strong>同類別、相同售價且仍有庫存</strong>的其他商品。</li>
+                <li><strong>外送訂單（🛵）</strong>：不佔桌位，<strong>不接單或逾時忽略不會留差評</strong>；接單後由咖啡師製作、<strong>外送員專責配送（每趟實際時間 30 秒，不受 2x 影響）</strong>，接單卡片會顯示「目前未送單數」。若接單後等候逾時未出門，客人會<strong>棄單並留 1.5★ 差評</strong>。</li>
+                <li><strong>無法供應／候補逾時</strong>：內用無法供應、櫃檯排隊超時或候補區逾時未入座，皆會離開並留下 <strong>1.5★ 差評</strong>，影響店面口碑星等（<code>1.0 ～ 5.0★</code>）。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="guide-grid-2" style="margin-top:12px;">
+            <div class="guide-box">
+              <h4>🏆 過關條件與系統功能</h4>
+              <ul>
+                <li><strong>雙軌過關（二擇一）</strong>：達成該關卡的<strong>「目標現金」</strong>或<strong>「穩健經營滿指定天數」</strong>任一項即通關！</li>
+                <li><strong>赤字與重來</strong>：每日結算扣除租金與員工日薪後，若現金低於 <code>$0</code> 則本關失敗，可重新挑戰。</li>
+                <li><strong>聲音設定</strong>：在首頁或右上角系統選單，可分別開關背景音樂與音效並調整音量。</li>
+                <li><strong>存檔與回存</strong>：右上角 <code>⚙️ 系統 ▾</code> 可匯出 JSON 存檔或從本機讀取存檔。</li>
+              </ul>
+            </div>
+
+            <div class="guide-box">
+              <h4>📊 5 大關卡目標一覽</h4>
+              <div class="guide-table-wrap"><table class="guide-table">
+                <thead>
+                  <tr><th>關卡</th><th>啟動現金</th><th>日租</th><th>過關目標（擇一）</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>第 1 關・巷弄手沖小館</td><td>$6,500</td><td>$150</td><td>5 天 ／ $11,000</td></tr>
+                  <tr><td>第 2 關・街角人氣甜點屋</td><td>$10,000</td><td>$260</td><td>10 天 ／ $22,000</td></tr>
+                  <tr><td>第 3 關・精品午茶沙龍</td><td>$16,000</td><td>$420</td><td>15 天 ／ $40,000</td></tr>
+                  <tr><td>第 4 關・都會旗艦咖啡館</td><td>$24,000</td><td>$620</td><td>20 天 ／ $68,000</td></tr>
+                  <tr><td>第 5 關・烘焙咖啡殿堂</td><td>$35,000</td><td>$880</td><td>25 天 ／ $105,000</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 分頁 2：操作與觸控 -->
+        <section class="guide-pane hidden" role="tabpanel" id="pane-controls" aria-labelledby="tab-controls" data-guide-pane="controls">
+          <div class="guide-section-title">🖱️ 滑鼠、鍵盤與觸控操作圖解</div>
+          <div class="guide-devices">
+            <svg viewBox="5 5 374 188" width="100%" role="img" aria-label="滑鼠鍵盤操作圖解">
+              <rect x="8" y="8" width="368" height="182" rx="14" fill="#fff9ee" stroke="#dfcaa4" stroke-width="1.8"/>
+              <text x="24" y="32" font-size="14" font-weight="800" fill="#5c3a21">💻 電腦版操作（滑鼠＋鍵盤）</text>
+              <rect x="30" y="48" width="66" height="96" rx="30" fill="#fdf1da" stroke="#7a4c28" stroke-width="2.2"/>
+              <path d="M63,48 L63,92" stroke="#7a4c28" stroke-width="2"/>
+              <path d="M30,92 L96,92" stroke="#7a4c28" stroke-width="2"/>
+              <path d="M32,78 C32,56 44,49 62,49 L62,91 L32,91 Z" fill="#f5b942" opacity="0.65"/>
+              <path d="M64,49 C82,49 94,56 94,78 L94,91 L64,91 Z" fill="#58b878" opacity="0.55"/>
+              <rect x="59" y="61" width="8" height="18" rx="4" fill="#5c3a21"/>
+              <text x="47" y="83" text-anchor="middle" font-size="10.5" font-weight="800" fill="#3a2314">左</text>
+              <text x="79" y="83" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1e5631">右</text>
+              <text x="63" y="160" text-anchor="middle" font-size="11" fill="#6b4a2e">滾輪：縮放鏡頭</text>
+              <text x="112" y="64" font-size="12.5" font-weight="800" fill="#a65c17">● 左鍵拖曳地板</text>
+              <text x="124" y="81" font-size="11.5" fill="#4d321d">平移店面視角</text>
+              <text x="112" y="102" font-size="12.5" font-weight="800" fill="#a65c17">● 左鍵按住員工</text>
+              <text x="124" y="119" font-size="11.5" fill="#4d321d">直接拖曳調度（咖啡吧檯／餐桌）</text>
+              <text x="112" y="140" font-size="12.5" font-weight="800" fill="#2f8548">● 右鍵拖曳</text>
+              <text x="124" y="157" font-size="11.5" fill="#4d321d">360° 旋轉視角與調整俯仰角</text>
+              <rect x="24" y="166" width="336" height="18" rx="5" fill="#f3e4c9"/>
+              <text x="192" y="179" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4d321d">快捷鍵：[R] 旋轉設備 ｜ [Esc] 取消 ｜ [Space] 暫停／繼續</text>
+            </svg>
+            <svg viewBox="383 5 372 188" width="100%" role="img" aria-label="觸控操作圖解">
+              <rect x="386" y="8" width="366" height="182" rx="14" fill="#fff9ee" stroke="#dfcaa4" stroke-width="1.8"/>
+              <text x="402" y="32" font-size="14" font-weight="800" fill="#5c3a21">📱 手機／平板觸控操作</text>
+              <rect x="406" y="48" width="66" height="114" rx="12" fill="#3a2314" stroke="#7a4c28" stroke-width="2"/>
+              <rect x="412" y="58" width="54" height="92" rx="6" fill="#f6ead4"/>
+              <circle cx="430" cy="96" r="8" fill="#f5b942" stroke="#8a5214" stroke-width="1.5"/>
+              <circle cx="448" cy="112" r="8" fill="#f5b942" stroke="#8a5214" stroke-width="1.5"/>
+              <path d="M423,89 L417,83 M455,119 L461,125" stroke="#b86b1b" stroke-width="2" stroke-linecap="round"/>
+              <text x="439" y="144" text-anchor="middle" font-size="9.5" font-weight="700" fill="#5c3a21">雙指操作</text>
+              <text x="488" y="66" font-size="12.5" font-weight="800" fill="#2f8548">● 雙指拖曳／捏合／旋轉</text>
+              <text x="500" y="83" font-size="11.5" fill="#4d321d">平移畫面、縮放與旋轉 3D 視角</text>
+              <text x="488" y="106" font-size="12.5" font-weight="800" fill="#a65c17">● 單指點擊與拖曳</text>
+              <text x="500" y="123" font-size="11.5" fill="#4d321d">點選設備管理、長按拖曳員工</text>
+              <text x="488" y="146" font-size="12.5" font-weight="800" fill="#a65c17">● 兩段式擺放設備</text>
+              <text x="500" y="163" font-size="11.5" fill="#4d321d">點地板預覽位置 → 按「✓ 確認」</text>
+            </svg>
+          </div>
+          <div class="guide-grid-2">
+            <div class="guide-box">
+              <h4>💻 桌面滑鼠與鍵盤</h4>
+              <ul>
+                <li><strong>左鍵拖曳地板</strong>：平移畫面視角。</li>
+                <li><strong>右鍵拖曳</strong>：旋轉與調整俯仰視角。</li>
+                <li><strong>滑鼠滾輪</strong>：縮放畫面遠近。</li>
+                <li><strong>左鍵按住員工拖曳</strong>：直接將員工移動到咖啡吧檯或餐桌旁。</li>
+                <li><strong>點擊設備／餐桌</strong>：開啟右下角設備卡片（查看狀態、親自收桌清理、移動或拆除退回 70%）。</li>
+                <li><strong>連續擺放建造</strong>：在 <code>🏗️ 設備</code> 或 <code>✨ 裝飾品</code> 點選建造後，只要現金足夠即可<strong>連續點擊放置</strong>；按右鍵、<code>Esc</code> 或「取消」即可結束。</li>
+                <li><strong>快捷鍵</strong>：<code>R</code> 旋轉建造中的設備、<code>Esc</code> 取消建造、<code>Space</code> 暫停／繼續。</li>
+              </ul>
+            </div>
+
+            <div class="guide-box">
+              <h4>📱 手機／平板觸控操作</h4>
+              <ul>
+                <li><strong>雙指捏合／旋轉／平移</strong>：同時支援縮放、旋轉與移動視角。</li>
+                <li><strong>單指按住員工拖曳</strong>：移動員工位置。</li>
+                <li><strong>兩段式建造放置</strong>：點一下地板預覽位置，再點同一格或按左下角「<code>✓ 確認</code>」落定。</li>
+                <li><strong>左側庫存／右側櫃檯</strong>：點擊標題旁的 <code>▸ / ▾</code> 按鈕可隨時收合或展開，騰出更多畫面空間。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 分頁 3：設備與員工 -->
+        <section class="guide-pane hidden" role="tabpanel" id="pane-starter" aria-labelledby="tab-starter" data-guide-pane="starter">
+          <div class="guide-section-title">🪑 內用餐廳設備與人員分工</div>
+          <div class="guide-grid-2">
+            <div class="guide-box">
+              <h4>🏗️ 主要設備一覽</h4>
+              <div class="guide-table-wrap"><table class="guide-table">
+                <thead>
+                  <tr><th>設備</th><th>佔地</th><th>價格</th><th>功能說明</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>標準點餐收銀台</td><td>2×1</td><td>$450</td><td>排隊上限 6 組，玩家點餐排位用</td></tr>
+                  <tr><td>智慧叫號接待台</td><td>3×1</td><td>$1,100</td><td>第 3 關解鎖｜排隊上限 10 組，耐心 +25%</td></tr>
+                  <tr><td>1 人吧檯桌</td><td>1×1</td><td>$300</td><td>容納 1 位，省空間翻桌快</td></tr>
+                  <tr><td>2 人木質雙人桌</td><td>2×1</td><td>$550</td><td>容納 1–2 位，小費 +5%</td></tr>
+                  <tr><td>4 人家庭大桌</td><td>2×2</td><td>$950</td><td>容納 1–4 位（3 人組必備），小費 +10%</td></tr>
+                  <tr><td>義式咖啡吧檯</td><td>2×1</td><td>$650</td><td>員工煮咖啡出杯站（速度 1.0x）</td></tr>
+                  <tr><td>雙頭精品咖啡機站</td><td>2×1</td><td>$1,300</td><td>第 2 關解鎖｜出杯速度 1.5x</td></tr>
+                  <tr><td>甜點冷藏展示櫃</td><td>2×1</td><td>$550</td><td>提升客人加點甜點機率 +8%</td></tr>
+                  <tr><td>備品置物架</td><td>1×1</td><td>$250</td><td>增加備餐容量參考上限 +20 份</td></tr>
+                  <tr><td>候位等待沙發</td><td>2×1</td><td>$400</td><td>延長排隊與候補耐心 +30%</td></tr>
+                  <tr><td>咖啡廳綠植擺飾</td><td>1×1</td><td>$220</td><td>全店滿意小費 +4%</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+
+            <div class="guide-box">
+              <h4>👩‍🍳 員工職務分工與 ✨ 裝飾品</h4>
+              <div class="guide-table-wrap"><table class="guide-table">
+                <thead>
+                  <tr><th>職務</th><th>招募費</th><th>日薪</th><th>職責特色</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>全能店員</strong></td><td>$300</td><td>$180</td><td>煮咖啡、內用送餐、收桌清理全包，開局推薦</td></tr>
+                  <tr><td><strong>專職咖啡師</strong></td><td>$250</td><td>$140</td><td>專注於咖啡機出杯，<strong>製作速度 +25%</strong></td></tr>
+                  <tr><td><strong>外場服務生</strong></td><td>$200</td><td>$110</td><td>專注於內用送餐與收桌，<strong>移動速度 +15%</strong></td></tr>
+                  <tr><td><strong>外送員</strong></td><td>$240</td><td>$130</td><td>專責外送訂單配送（每趟<strong>實際時間 30 秒</strong>）</td></tr>
+                </tbody>
+              </table></div>
+              <p style="font-size:12.5px;margin-top:10px;line-height:1.6;">
+                💡 可隨時在上方 <code>👩‍🍳 人員</code> 抽屜切換在店員工職務（外送途中須返店後再切換），也可點擊髒桌卡片親自按「🧹 親自清理」加速翻桌！
+              </p>
+              <p style="font-size:12.5px;margin-top:8px;line-height:1.6;">
+                ✨ <strong>裝飾品系統</strong>：點擊頂部 <code>✨ 人氣</code> 或 <code>🏗️ 設備 → ✨ 裝飾品</code>，可選購 11 款裝飾擺設（+2% ～ +10%）。<strong>同款只計一次，全店上限 +30% 來客速度</strong>，免費移動、拆除退 70%。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 分頁 4：備餐與秘訣 -->
+        <section class="guide-pane hidden" role="tabpanel" id="pane-tips" aria-labelledby="tab-tips" data-guide-pane="tips">
+          <div class="guide-section-title">✨ 菜單同價替換組與經營秘訣</div>
+          <div class="guide-grid-2">
+            <div class="guide-box">
+              <h4>☕ 咖啡菜單（售價／成本／同價組）</h4>
+              <div class="guide-table-wrap"><table class="guide-table">
+                <thead><tr><th>品名</th><th>解鎖</th><th>成本</th><th>售價</th><th>毛利</th></tr></thead>
+                <tbody>
+                  <tr><td>美式咖啡</td><td>1</td><td>$25</td><td>$80</td><td>$55</td></tr>
+                  <tr><td>冷萃黑咖啡</td><td>1</td><td>$30</td><td>$80</td><td>$50</td></tr>
+                  <tr><td>經典拿鐵</td><td>1</td><td>$40</td><td>$120</td><td>$80</td></tr>
+                  <tr><td>焦糖瑪奇朵</td><td>1</td><td>$45</td><td>$120</td><td>$75</td></tr>
+                  <tr><td>榛果卡布奇諾</td><td>2</td><td>$55</td><td>$160</td><td>$105</td></tr>
+                  <tr><td>燕麥奶拿鐵</td><td>2</td><td>$60</td><td>$160</td><td>$100</td></tr>
+                  <tr><td>精品手沖單品</td><td>3</td><td>$75</td><td>$220</td><td>$145</td></tr>
+                  <tr><td>冰滴藝伎特調</td><td>3</td><td>$85</td><td>$220</td><td>$135</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+
+            <div class="guide-box">
+              <h4>🍰 甜點菜單（售價／成本／同價組）</h4>
+              <div class="guide-table-wrap"><table class="guide-table">
+                <thead><tr><th>品名</th><th>解鎖</th><th>成本</th><th>售價</th><th>毛利</th></tr></thead>
+                <tbody>
+                  <tr><td>經典原味可頌</td><td>1</td><td>$30</td><td>$90</td><td>$60</td></tr>
+                  <tr><td>海鹽奶油捲</td><td>1</td><td>$32</td><td>$90</td><td>$58</td></tr>
+                  <tr><td>紐約起司蛋糕</td><td>1</td><td>$50</td><td>$140</td><td>$90</td></tr>
+                  <tr><td>草莓鮮奶油蛋糕</td><td>1</td><td>$55</td><td>$140</td><td>$85</td></tr>
+                  <tr><td>提拉米蘇</td><td>2</td><td>$70</td><td>$190</td><td>$120</td></tr>
+                  <tr><td>法式檸檬塔</td><td>2</td><td>$68</td><td>$190</td><td>$122</td></tr>
+                  <tr><td>開心果千層派</td><td>3</td><td>$90</td><td>$240</td><td>$150</td></tr>
+                  <tr><td>黑松露巧克力塔</td><td>3</td><td>$95</td><td>$240</td><td>$145</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+          </div>
+
+          <div class="guide-box" style="margin-top:12px;">
+            <h4>💡 店長高分秘訣</h4>
+            <ul>
+              <li><strong>同價備餐策略</strong>：同價格帶（如 $80 的美式／冷萃）建議<strong>平均搭配備餐</strong>，這樣其中一款賣完時，就能直接用另一款同價商品替換，避免吃差評或被迫花 1.3x 急補！</li>
+              <li><strong>小桌坐小客群</strong>：盡量把 1 人客安排在 1 人桌、2 人客坐 2 人桌，把 <strong>4 人家庭桌</strong>留給 3–4 人客群，否則 3 人組會卡在候補區吃逾時差評。</li>
+              <li><strong>善用候補沙發</strong>：若經常排隊爆滿，先增設 1 座<strong>候位等待沙發</strong>（+$400），能延長排隊與候補耐心 <strong>+30%</strong>，爭取翻桌時間。</li>
+              <li><strong>親自收桌救急</strong>：尖峰時段如果員工都在忙煮咖啡，店長可以直接點擊髒桌按「🧹 親自清理」立刻騰出空位接候補！</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div class="guide-footer title-actions">
+        <button id="btn-help-close" class="primary-btn" type="button">返回遊戲</button>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
