@@ -6,9 +6,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>咖啡小當家｜Coffee Shop Manager</title>
-  <script type="module" crossorigin src="./assets/game-C1MyBw0R.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/config-DQjV7YQH.js">
-  <link rel="stylesheet" crossorigin href="./assets/config-B0kmr7dr.css">
+  <script type="module" crossorigin src="./assets/game-B6xLOfji.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/config-D7TerAYr.js">
+  <link rel="stylesheet" crossorigin href="./assets/config-DnvFg7IJ.css">
 </head>
 <body>
   <!-- 3D 畫布與世界浮動標籤 -->
@@ -72,6 +72,7 @@
           <button id="btn-help" class="sys-menu-item" role="menuitem">📖 遊戲說明</button>
           <button id="btn-mute" class="sys-menu-item" role="menuitem" aria-haspopup="dialog">🔊 聲音設定</button>
           <button id="btn-menu" class="sys-menu-item" role="menuitem">🏠 關卡選單</button>
+          <a id="link-game-home" class="sys-menu-item" role="menuitem" href="https://unitesys.github.io/game/" target="_blank" rel="noopener noreferrer">🌐 遊戲官網</a>
         </div>
         <input id="input-load-json" type="file" accept=".json,application/json" class="hidden" />
       </div>
@@ -147,11 +148,13 @@
           <span>右鍵拖曳 <b>旋轉視角</b></span> ｜ <span>左鍵拖曳地板 <b>平移</b></span> ｜ <span>滾輪 <b>縮放</b></span> ｜ <span>左鍵/單指按住員工 <b>拖曳移動</b></span> ｜ <span>觸控 <b>雙指縮放/旋轉/平移</b></span> ｜ <span><b>R</b> 旋轉設備</span> ｜ <span><b>Space</b> 暫停</span>
         </div>
         <div class="title-actions">
-          <button id="title-guide" class="secondary-btn" title="另開完整遊戲說明視窗">📖 遊戲說明</button>
-          <button id="title-audio" class="secondary-btn" aria-haspopup="dialog">🔊 聲音設定</button>
-          <button id="title-load-json" class="secondary-btn" title="從本機讀取 JSON 存檔繼續經營">📂 讀取存檔</button>
+          <button id="title-guide" class="secondary-btn" title="另開完整遊戲說明視窗">📖 <span class="btn-label-mobile-hide">遊戲</span>說明</button>
+          <button id="title-audio" class="secondary-btn" aria-haspopup="dialog">🔊 聲音<span class="btn-label-mobile-hide">設定</span></button>
+          <button id="title-load-json" class="secondary-btn" title="從本機讀取 JSON 存檔繼續經營">📂 讀<span class="btn-label-mobile-hide">取存</span>檔</button>
+          <a id="title-download" href="https://github.com/unitesys/coffee/releases/download/single-player/coffee-single-player.zip" download>⬇ 遊戲下載</a>
           <button id="btn-start-game" class="primary-btn" style="margin-left:auto;">開始營業 ▶</button>
         </div>
+        <div class="copyright-footer">© 2026 <a href="https://www.unitesys.com.tw" target="_blank" rel="noopener noreferrer">雲太系統設計</a></div>
       </div>
     </div>
   </div>
