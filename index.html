@@ -6,9 +6,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>咖啡小當家｜Coffee Shop Manager</title>
-  <script type="module" crossorigin src="./assets/game-D1op5vjV.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/config-CAS3gbRQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/config-DafuFruU.css">
+  <script type="module" crossorigin src="./assets/game-BUJXMNWY.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/config-CXal53s_.js">
+  <link rel="stylesheet" crossorigin href="./assets/config-C8Gl4syz.css">
 </head>
 <body>
   <!-- 3D 畫布與世界浮動標籤 -->
@@ -159,7 +159,7 @@
           <a id="title-download" href="https://github.com/unitesys/coffee/releases/download/single-player/coffee-single-player.zip" download><svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg><span class="download-label">遊戲下載</span></a>
           <button id="btn-start-game" class="primary-btn" style="margin-left:auto;">開始營業 ▶</button>
         </div>
-        <div class="copyright-footer">© 2026 <a href="https://www.unitesys.com.tw" target="_blank" rel="noopener noreferrer">雲太系統設計</a> <a class="feedback-link" href="mailto:blacleagle1028@gmail.com?subject=%E5%92%96%E5%95%A1%E5%B0%8F%E7%95%B6%E5%AE%B6%20%E6%84%8F%E8%A6%8B%E5%9B%9E%E9%A5%8B"><svg class="feedback-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3" fill="#fff2ce"/><path d="m3 6 9 7 9-7M3 18l6-6m12 6-6-6" fill="none"/></svg>意見回饋</a></div>
+        <div class="copyright-footer">© 2026 <a href="https://www.unitesys.com.tw" target="_blank" rel="noopener noreferrer">雲太系統設計</a> <a class="feedback-link" href="mailto:blacleagle1028@gmail.com?subject=%E5%92%96%E5%95%A1%E5%B0%8F%E7%95%B6%E5%AE%B6%20%E6%84%8F%E8%A6%8B%E5%9B%9E%E9%A5%8B"><svg class="feedback-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3" fill="#fff2ce"/><path d="m3 6 9 7 9-7M3 18l6-6m12 6-6-6" fill="none"/></svg>意見回饋</a><button id="show-play-stats" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#ffc355" stroke="#885023" stroke-width="1.5"><rect x="2" y="12" width="5" height="9" rx="1"/><rect x="10" y="4" width="5" height="17" rx="1"/><rect x="18" y="8" width="5" height="13" rx="1"/></svg>遊玩統計</button></div>
       </div>
     </div>
   </div>
@@ -246,5 +246,14 @@
     </form>
   </dialog>
 
+  <dialog id="play-stats" aria-labelledby="stats-title">
+    <button type="button" class="stats-close" aria-label="關閉">×</button>
+    <h2 id="stats-title">咖啡小當家 · 遊玩統計</h2>
+    <output aria-live="polite"></output>
+    <div class="stats-total">合計遊玩 <strong>—</strong> 次</div>
+    <div class="stats-list"></div>
+    <p>開始、重玩、進入下一關或成功讀檔，各計一次。</p>
+    <button type="button" class="stats-refresh">重新整理</button>
+  </dialog>
 </body>
 </html>
